@@ -155,7 +155,8 @@ def main():
         try:
             out[key] = fn()
         except Exception as e:                      # keep yesterday's value
-            failed.append(f"{key}: {type(e).__name__}: {e}")
+            # type only: Action logs are public and an error text could carry a source URL
+            failed.append(f"{key}: {type(e).__name__}")
     out["user"] = USER
     out["fetched"] = datetime.now(timezone.utc).strftime("%Y-%m-%d")
     os.makedirs(os.path.dirname(OUT), exist_ok=True)

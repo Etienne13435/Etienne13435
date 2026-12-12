@@ -13,6 +13,7 @@ import json
 import os
 import re
 from datetime import date
+from urllib.parse import quote
 
 import charts
 import charts_data
@@ -23,6 +24,8 @@ ASSETS = os.path.join(ROOT, "assets")
 
 s = json.load(open(os.path.join(ROOT, "data", "snapshot.json"), encoding="utf-8"))
 p = json.load(open(os.path.join(ROOT, "data", "public.json"), encoding="utf-8"))
+_live = os.path.join(ROOT, "data", "live.json")       # {"gist": id} once the server reports
+LIVE_GIST = json.load(open(_live, encoding="utf-8"))["gist"] if os.path.exists(_live) else ""
 USER = p.get("user", s["user"])
 os.makedirs(ASSETS, exist_ok=True)
 
@@ -135,6 +138,18 @@ BLOCKS = [
     img("stats", f"{en(s['total_gb'])} GB, {en(s['total_files'])} files, "
                  f"{n_inst} instruments, {years} years of history, "
                  f"{en(contribs)} contributions in the last 365 days"),
+]
+if LIVE_GIST:
+    raw = f"https://gist.githubusercontent.com/{USER}/{LIVE_GIST}/raw/"
+    BLOCKS += [
+        ("h2", "Live"),
+        ("badges", ["https://img.shields.io/endpoint?style=for-the-badge&url="
+                    + quote(raw + f, safe="") for f in
+                    ("live.json", "paper.json", "health.json", "uptime.json", "heartbeat.json")]),
+        ("sub", "Reported by the trading server itself every 15 minutes. Counts only: "
+                "no strategy names, symbols or amounts ever leave it."),
+    ]
+BLOCKS += [
     ("h2", "About"),
     *[("p", x) for x in ABOUT],
 ]
@@ -269,6 +284,9 @@ This repo builds the GitHub profile of `{USER}`. It holds no research code.
 ## Rules
 - Never name a data vendor or exchange as a data source, in any chart, alt text or commit.
 - No other businesses or side companies on this profile. It is about trading and research only.
+- Nothing about the servers: no IP, hostname, provider, unit or service name, path.
+  The live badges carry counts and fixed words only (see the server's github_status.py).
+- No strategy names, symbols traded, sizes, amounts, accounts or venues.
 - Every chart twice: `-light.svg` and `-dark.svg`, embedded with `<picture>`.
 - No JavaScript in SVG, GitHub does not run it. Animate with SMIL and CSS.
 - Price charts carry the note that they show market data, not performance.

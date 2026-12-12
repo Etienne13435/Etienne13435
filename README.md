@@ -10,6 +10,18 @@
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="./assets/stats-light.svg"/><img alt="774 GB, 962,332 files, 31 instruments, 16 years of history, 5,495 contributions in the last 365 days" src="./assets/stats-light.svg" width="100%"/></picture></p>
 
+## Live
+
+<p align="center">
+<img alt="" src="https://img.shields.io/endpoint?style=for-the-badge&url=https%3A%2F%2Fgist.githubusercontent.com%2FEtienne13435%2F5be8c412cdff8ae88d851c3a8499594d%2Fraw%2Flive.json"/>
+<img alt="" src="https://img.shields.io/endpoint?style=for-the-badge&url=https%3A%2F%2Fgist.githubusercontent.com%2FEtienne13435%2F5be8c412cdff8ae88d851c3a8499594d%2Fraw%2Fpaper.json"/>
+<img alt="" src="https://img.shields.io/endpoint?style=for-the-badge&url=https%3A%2F%2Fgist.githubusercontent.com%2FEtienne13435%2F5be8c412cdff8ae88d851c3a8499594d%2Fraw%2Fhealth.json"/>
+<img alt="" src="https://img.shields.io/endpoint?style=for-the-badge&url=https%3A%2F%2Fgist.githubusercontent.com%2FEtienne13435%2F5be8c412cdff8ae88d851c3a8499594d%2Fraw%2Fuptime.json"/>
+<img alt="" src="https://img.shields.io/endpoint?style=for-the-badge&url=https%3A%2F%2Fgist.githubusercontent.com%2FEtienne13435%2F5be8c412cdff8ae88d851c3a8499594d%2Fraw%2Fheartbeat.json"/>
+</p>
+
+<p align="center"><sub>Reported by the trading server itself every 15 minutes. Counts only: no strategy names, symbols or amounts ever leave it.</sub></p>
+
 ## About
 
 I have only ever traded crypto perpetuals, and only Bitcoin. I started out by hand. Over the years more and more of it turned into code, and today it is all systematic.

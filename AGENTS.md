@@ -17,6 +17,9 @@ This repo builds the GitHub profile of `Etienne13435`. It holds no research code
 ## Rules
 - Never name a data vendor or exchange as a data source, in any chart, alt text or commit.
 - No other businesses or side companies on this profile. It is about trading and research only.
+- Nothing about the servers: no IP, hostname, provider, unit or service name, path.
+  The live badges carry counts and fixed words only (see the server's github_status.py).
+- No strategy names, symbols traded, sizes, amounts, accounts or venues.
 - Every chart twice: `-light.svg` and `-dark.svg`, embedded with `<picture>`.
 - No JavaScript in SVG, GitHub does not run it. Animate with SMIL and CSS.
 - Price charts carry the note that they show market data, not performance.
