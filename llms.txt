@@ -6,8 +6,8 @@
 Research setup: 774 GB of checked market data in 80 folders
 and 962,332 files, 31 instruments in 5-minute bars, 16 years of
 history. 84 price tapes are graded against twelve data checks
-(63 A, 17 B, 4 C). The research code is private. The public repos carry the
-installers and update feeds of private desktop apps; each needs a login.
+(63 A, 17 B, 4 C). The research code and the desktop apps
+are private; each app needs a login.
 
 ## Data
 - [profile.json](./data/profile.json): the numbers on this profile
@@ -15,6 +15,6 @@ installers and update feeds of private desktop apps; each needs a login.
 - [public.json](./data/public.json): calendar, repos, releases and BTC prices
 
 ## Apps
-- [Telo](https://github.com/Etienne13435/telo-releases): Terminal cockpit for running several coding agents side by side. Latest v0.19.13 (2026-12-07).
-- [NNT](https://github.com/Etienne13435/nnt-releases): Order flow terminal for crypto futures and spot. Latest v0.5.16 (2026-11-19).
-- [Multicharts](https://github.com/Etienne13435/multicharts-releases): Charting and backtesting platform, crypto first. Latest v0.1.5 (2026-07-26).
+- Telo: Terminal cockpit for running several coding agents side by side. Private, login required. Latest v0.19.13 (2026-12-07).
+- NNT: Order flow terminal for crypto futures and spot. Private, login required. Latest v0.5.16 (2026-11-19).
+- Multicharts: Charting and backtesting platform, crypto first. Private, login required. Latest v0.1.5 (2026-07-26).

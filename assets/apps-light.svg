@@ -4,7 +4,7 @@
 <style>.ac{animation:pop .7s cubic-bezier(.2,.85,.2,1) both}@keyframes pop{from{opacity:0;transform:translateY(10px)}}</style>
 <rect width="900" height="206" rx="12" fill="#ffffff" stroke="#d1d9e0"/>
 <text x="24" y="36" fill="#1f2328" font-size="19" font-weight="700">Desktop apps</text>
-<text x="876" y="36" fill="#818b98" font-size="11.5" text-anchor="end">latest release, checked daily</text>
+<text x="876" y="36" fill="#818b98" font-size="11.5" text-anchor="end">private · login required</text>
 <g class="ac" style="animation-delay:0.15s">
 <rect x="24" y="54" width="274.67" height="132" rx="10" fill="#f6f8fa" stroke="#d1d9e0"/>
 <text x="42" y="86" fill="#1f2328" font-size="18" font-weight="700">Telo</text>

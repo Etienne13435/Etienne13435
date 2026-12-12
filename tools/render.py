@@ -252,8 +252,8 @@ open(os.path.join(ROOT, "llms.txt"), "w", encoding="utf-8").write(f"""# {USER}
 Research setup: {en(s['total_gb'])} GB of checked market data in {s['n_folders']} folders
 and {en(s['total_files'])} files, {n_inst} instruments in 5-minute bars, {years} years of
 history. {len(tapes)} price tapes are graded against twelve data checks
-({ga} A, {gbb} B, {gcc} C). The research code is private. The public repos carry the
-installers and update feeds of private desktop apps; each needs a login.
+({ga} A, {gbb} B, {gcc} C). The research code and the desktop apps
+are private; each app needs a login.
 
 ## Data
 - [profile.json](./data/profile.json): the numbers on this profile
@@ -261,8 +261,8 @@ installers and update feeds of private desktop apps; each needs a login.
 - [public.json](./data/public.json): calendar, repos, releases and BTC prices
 
 ## Apps
-""" + "\n".join(f"- [{r['app']}](https://github.com/{USER}/{r['repo']}): "
-                f"{APPS[r['app']][0]} Latest {r['tag']} ({r['date']})."
+""" + "\n".join(f"- {r['app']}: {APPS[r['app']][0]} Private, login required. "
+                f"Latest {r['tag']} ({r['date']})."
                 for r in p.get("releases", []) if r["app"] in APPS) + "\n")
 
 open(os.path.join(ROOT, "AGENTS.md"), "w", encoding="utf-8").write(f"""# AGENTS.md

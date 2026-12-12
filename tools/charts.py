@@ -372,7 +372,7 @@ def apps(t, items, h=206):
              style)
     o.append(f'<rect width="{W}" height="{h}" rx="12" fill="{t["bg"]}" stroke="{t["border"]}"/>')
     o.append(txt(24, 36, "Desktop apps", t["text"], 19, 700))
-    o.append(txt(W - 24, 36, "latest release, checked daily", t["faint"], 11.5, anchor="end"))
+    o.append(txt(W - 24, 36, "private · login required", t["faint"], 11.5, anchor="end"))
     cw = (W - 48 - 2 * 14) / 3
     for i, (name, line, stack, tag, date_) in enumerate(items):
         x = 24 + i * (cw + 14)
