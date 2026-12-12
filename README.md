@@ -8,7 +8,7 @@
 <img alt="" src="https://img.shields.io/badge/instruments-31-1f6feb?style=for-the-badge&logo=bitcoin"/>
 </p>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="./assets/stats-light.svg"/><img alt="774 GB, 962,332 files, 31 instruments, 16 years of history, 5,494 contributions in the last 365 days" src="./assets/stats-light.svg" width="100%"/></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="./assets/stats-light.svg"/><img alt="774 GB, 962,332 files, 31 instruments, 16 years of history, 5,495 contributions in the last 365 days" src="./assets/stats-light.svg" width="100%"/></picture></p>
 
 ## About
 
