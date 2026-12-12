@@ -95,13 +95,21 @@ def repos():
             for r in sorted(data, key=lambda r: (-r["stargazers_count"], r["name"]))]
 
 
-def releases():
+def releases(previous=()):
+    """Latest release per app. An app whose repo is private or unreachable keeps
+    its last known entry instead of freezing the others."""
+    prev = {r["app"]: r for r in previous}
     out = []
     for name, repo in APPS:
-        r = gh(f"/repos/{USER}/{repo}/releases/latest")
-        out.append({"app": name, "repo": repo, "tag": r["tag_name"],
-                    "date": r["published_at"][:10],
-                    "downloads": sum(a.get("download_count", 0) for a in r.get("assets", []))})
+        try:
+            r = gh(f"/repos/{USER}/{repo}/releases/latest")
+            out.append({"app": name, "repo": repo, "tag": r["tag_name"],
+                        "date": r["published_at"][:10]})
+        except Exception:                                   # noqa: BLE001
+            if name in prev:
+                out.append(prev[name])
+    if not out:
+        raise RuntimeError("no release reachable")
     return out
 
 
@@ -150,7 +158,7 @@ def main():
     out = dict(old)
     failed = []
     for key, fn in (("contributions", contributions), ("followers", followers),
-                    ("repos", repos), ("releases", releases),
+                    ("repos", repos), ("releases", lambda: releases(old.get("releases", []))),
                     ("btc_curve", btc_curve), ("btc_session", btc_session)):
         try:
             out[key] = fn()

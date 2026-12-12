@@ -12,7 +12,7 @@
  "tapes_grade_a": 63,
  "tapes_grade_b": 17,
  "tapes_grade_c": 4,
- "contributions_365d": 5495,
+ "contributions_365d": 5496,
  "active_days_365d": 207,
  "longest_streak_days": 154,
  "families": [
@@ -30,8 +30,7 @@
    "app": "Telo",
    "repo": "telo-releases",
    "tag": "v0.19.13",
-   "date": "2026-12-07",
-   "downloads": 2654
+   "date": "2026-12-07"
   },
   {
    "app": "NNT",
@@ -44,8 +43,7 @@
    "app": "Multicharts",
    "repo": "multicharts-releases",
    "tag": "v0.1.5",
-   "date": "2026-07-26",
-   "downloads": 11
+   "date": "2026-07-26"
   }
  ],
  "repos": [
@@ -66,12 +64,6 @@
    "desc": "Production-grade Rust-native trading engine with deterministic event-driven architecture",
    "stars": 0,
    "fork": true
-  },
-  {
-   "name": "nnt-releases",
-   "desc": "NNT release binaries. The app auto-checks this repo's latest release for updates (see NNT_UPDATE_REPO).",
-   "stars": 0,
-   "fork": false
   },
   {
    "name": "telo-releases",
