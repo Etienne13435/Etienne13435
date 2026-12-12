@@ -1,7 +1,8 @@
-"""Collect the numbers the profile shows into data/snapshot.json.
+"""Collect the data-catalog numbers the profile shows into data/snapshot.json.
 
 Run this locally against the private research repo; it is the only step that
-touches it. What lands in the snapshot is deliberately coarse: folder
+touches it. Everything public (calendar, repos, releases, BTC prices) comes
+from tools/fetch_public.py instead, which also runs on GitHub every day. What lands in the snapshot is deliberately coarse: folder
 *families* rather than folder names, tape labels reduced to instrument plus
 timeframe, and counts rather than contents. Nothing here identifies a data
 vendor, and the snapshot is what the renderer draws from, so a published
@@ -14,7 +15,6 @@ import json
 import os
 import re
 import sys
-import urllib.request
 from datetime import date
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -38,12 +38,17 @@ TF = _map["timeframes"]
 SRC = _map["sources"]       # where to read from inside QUANT_ROOT
 
 
+# the local mapping still names families in German; the profile is English
+FAMILY_EN = {"Vendor-Archive": "Archives", "Bibliothek": "Library", "Live-Daten": "Live data",
+             "Altdata": "Alt data", "Sonstiges": "Other"}
+
+
 def family(path):
     p = path.strip("`").strip()
     for pre, fam in FAMILIES:
         if p.startswith(pre):
-            return fam
-    return "Sonstiges"
+            return FAMILY_EN.get(fam, fam)
+    return "Other"
 
 
 def gb(x):
@@ -120,52 +125,11 @@ def instruments():
     return out
 
 
-def btc_series(days_back="2026-10-06", step=5):
-    """The session used for the market profile, plus a thinned daily close line."""
-    rows = []
-    with open(os.path.join(QUANT, SRC["reference_tape"]), encoding="utf-8") as f:
-        f.readline()
-        for line in f:
-            rows.append(line.rstrip().split(","))
-    sess = [[r[0]] + [float(x) for x in r[1:6]] for r in rows if r[0][:10] >= days_back]
-    daily = {}
-    for r in rows:
-        daily[r[0][:10]] = float(r[4])
-    d = sorted(daily.items())
-    return sess, [d[i] for i in range(0, len(d), step)] + [d[-1]]
-
-
-def contributions(user):
-    """Daily contribution counts off the public profile page (private ones
-    are included when the account shows them)."""
-    req = urllib.request.Request(f"https://github.com/users/{user}/contributions",
-                                 headers={"User-Agent": "profile-generator"})
-    html = urllib.request.urlopen(req, timeout=30).read().decode("utf-8", "replace")
-    cells = re.findall(r'data-date="(\d{4}-\d\d-\d\d)"[^>]*id="([^"]+)"', html)
-    tips = dict(re.findall(r'<tool-tip[^>]*for="([^"]+)"[^>]*>([^<]*)</tool-tip>', html))
-    days = []
-    for d, cid in cells:
-        m = re.match(r"(\d+) contribution", tips.get(cid, ""))
-        days.append([d, int(m.group(1)) if m else 0])
-    days.sort()
-    return days[-365:]
-
-
-def repos(user):
-    req = urllib.request.Request(f"https://api.github.com/users/{user}/repos?per_page=100",
-                                 headers={"User-Agent": "profile-generator"})
-    data = json.loads(urllib.request.urlopen(req, timeout=30).read().decode("utf-8"))
-    return [{"name": r["name"], "desc": r["description"] or "",
-             "stars": r["stargazers_count"], "fork": bool(r["fork"])}
-            for r in sorted(data, key=lambda r: (-r["stargazers_count"], r["name"]))]
-
-
 def main():
     if not QUANT or not os.path.isdir(QUANT):
         sys.exit("set QUANT_ROOT to the research repository")
     folders, tapes, archives, generated = catalog()
     inst = instruments()
-    sess, curve = btc_series()
     snap = {
         "user": USER,
         "built": date.today().isoformat(),
@@ -178,16 +142,12 @@ def main():
         "n_folders": len(folders),
         "instruments": inst,
         "bars_total": sum(v["rows"] for v in inst.values()),
-        "btc_session": sess,
-        "btc_curve": curve,
-        "contributions": contributions(USER),
-        "repos": repos(USER),
     }
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
     json.dump(snap, open(OUT, "w", encoding="utf-8"), ensure_ascii=False)
     print(f'{snap["n_folders"]} folders, {snap["total_gb"]:,.0f} GB, '
           f'{len(snap["tapes"])} tapes, {len(inst)} instruments, '
-          f'{len(snap["contributions"])} days -> {OUT}')
+          f'-> {OUT}')
 
 
 if __name__ == "__main__":

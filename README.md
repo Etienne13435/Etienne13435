@@ -1,92 +1,66 @@
 <h1 align="center">Etienne</h1>
 
-<p align="center"><b>Ich vermesse Märkte und baue die Werkzeuge dazu.</b><br/>
-475 GB geprüfte Marktdaten, 31 Instrumente in 5-Minuten-Auflösung, 16 Jahre Historie — ein Research-Stack von der Datenhaltung bis zum Live-Bot. 
+<p align="center">I build and run systematic trading strategies on Bitcoin perpetuals. Most of my time goes into the setup behind them: market data, backtests, paper runs and the bots that trade live.</p>
 
 <p align="center">
 <img alt="" src="https://img.shields.io/github/followers/Etienne13435?style=for-the-badge&logo=github&label=followers"/>
-<img alt="" src="https://img.shields.io/badge/marktdaten-475_GB-FF6A00?style=for-the-badge&logo=databricks"/>
-<img alt="" src="https://img.shields.io/badge/instrumente-31-1f6feb?style=for-the-badge&logo=bitcoin"/>
+<img alt="" src="https://img.shields.io/badge/market_data-773_GB-FF6A00?style=for-the-badge&logo=databricks"/>
+<img alt="" src="https://img.shields.io/badge/instruments-31-1f6feb?style=for-the-badge&logo=bitcoin"/>
 </p>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="./assets/stats-light.svg"/><img alt="475 GB, 866.064 Dateien, 31 Instrumente, 16 Jahre Historie" src="./assets/stats-light.svg" width="100%"/></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="./assets/stats-light.svg"/><img alt="774 GB, 962,332 files, 31 instruments, 16 years of history, 5,494 contributions in the last 365 days" src="./assets/stats-light.svg" width="100%"/></picture></p>
 
-## Der Datenbestand
+## About
 
-Alles fängt bei den Daten an. Wer ihnen glaubt, statt sie zu prüfen, backtestet sein eigenes Wunschdenken. Deshalb steht am Anfang ein Katalog: jeder Ordner erfasst, jede Preis-Tape benotet.
+I have only ever traded crypto perpetuals, and only Bitcoin. I started out by hand. Over the years more and more of it turned into code, and today it is all systematic.
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/city-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="./assets/city-light.svg"/><img alt="Isometrische Stadt mit einem Turm pro Datenordner, Höhe nach Grösse" src="./assets/city-light.svg" width="100%"/></picture></p>
+The setup runs on my own machines and servers. There is a data store with checked price history, a backtest engine that charges the real costs of the venue I trade on, and paper runs where a strategy has to hold up before it gets any money. Ideas that only work with perfect fills, or only in one stretch of history, go to the archive.
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/quality-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="./assets/quality-light.svg"/><img alt="Gitter aller Preis-Tapes gegen zwölf Datenprüfungen mit Note" src="./assets/quality-light.svg" width="100%"/></picture></p>
+## Apps
 
-**63 von 84 Tapes tragen Note A**, 17 Note B, 4 Note C. Ein markiertes Feld heisst nicht kaputt — es heisst geprüft und gekennzeichnet, damit der Backtest die Stelle kennt, statt über sie zu stolpern.
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/apps-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="./assets/apps-light.svg"/><img alt="Telo, NNT and Multicharts with their latest release, private apps" src="./assets/apps-light.svg" width="100%"/></picture></p>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/planet-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="./assets/planet-light.svg"/><img alt="Rotierende Kugel mit einem Punkt pro Instrument im Datenbestand" src="./assets/planet-light.svg" width="100%"/></picture></p>
+Private tools I build for my own work. Each app needs a login, and the source code is private.
 
-## Wie gehandelt wird
+## The data
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/profile-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="./assets/profile-light.svg"/><img alt="Volumen am Preis für BTCUSDT mit Point of Control und Value Area" src="./assets/profile-light.svg" width="100%"/></picture></p>
+Every backtest is only as good as the data under it, so I keep a catalog of all of it. Each folder is listed, and each price tape goes through twelve checks and gets a grade.
 
-## Worauf es ankommt
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/city-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="./assets/city-light.svg"/><img alt="Isometric city with one tower per data folder, height by size" src="./assets/city-light.svg" width="100%"/></picture></p>
 
-Die Reihenfolge, in der ich selbst arbeite, mit dem Grund daneben — nicht nach Sternen sortiert, sondern danach, was das nächste Stück trägt.
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/quality-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="./assets/quality-light.svg"/><img alt="Grid of all price tapes against twelve data checks, with grades" src="./assets/quality-light.svg" width="100%"/></picture></p>
 
-| Rang | Baustein | Warum er zählt |
+63 of 84 tapes have grade A, 17 grade B and 4 grade C. A flagged cell is a known issue that the backtest takes into account.
 
-| --- | --- | --- |
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/planet-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="./assets/planet-light.svg"/><img alt="Rotating sphere with one point per instrument in the data store" src="./assets/planet-light.svg" width="100%"/></picture></p>
 
-| 1 | Datenlager | 475 GB über 866.064 Dateien, dedupliziert, zeitzonenrein, nach zwölf Prüfungen benotet. Jede Zahl weiter unten hängt daran. |
+## Markets
 
-| 2 | Backtest-Engine | Kosten zum echten Venue-Preis, Paritäts-Gate gegen den Live-Bot. Ohne das ist ein Sharpe eine Meinung. |
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/profile-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="./assets/profile-light.svg"/><img alt="Volume at price for BTCUSDT over the last 3 days, with point of control and value area" src="./assets/profile-light.svg" width="100%"/></picture></p>
 
-| 3 | Paper-Strecken | Jede Strategie läuft erst Monate papieren, bevor Geld fliesst. Urteil nach fester Trade-Zahl, nicht nach Gefühl. |
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/curve-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="./assets/curve-light.svg"/><img alt="BTCUSDT daily closes since 2019 on a log scale" src="./assets/curve-light.svg" width="100%"/></picture></p>
 
-| 4 | Desktop-Apps | Telo, NNT, Multicharts — die Oberflächen, über die der Research bedienbar wird. |
+## How I work
 
-## Nach Zahlen
+- Data first. Every tape is deduplicated, on one time zone and graded before I use it.
+- Costs at the real venue price, and a parity check between backtest and live bot.
+- Paper before money. The verdict comes after a fixed number of trades.
+- The holdout is set before the run and not moved afterwards.
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/calendar-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="./assets/calendar-light.svg"/><img alt="Kalender der Beiträge der letzten 365 Tage" src="./assets/calendar-light.svg" width="100%"/></picture></p>
+## Activity
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/curve-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="./assets/curve-light.svg"/><img alt="BTCUSDT-Schlusskurse seit 2019 auf log-Skala" src="./assets/curve-light.svg" width="100%"/></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/calendar-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="./assets/calendar-light.svg"/><img alt="Calendar of contributions over the last 365 days" src="./assets/calendar-light.svg" width="100%"/></picture></p>
 
-## Hier anfangen
+## Stack
 
-- [multicharts-releases](https://github.com/Etienne13435/multicharts-releases) — Multicharts desktop — public auto-update feed (installers + latest.json). Source is private.
-- [nnt-releases](https://github.com/Etienne13435/nnt-releases) — NNT release binaries. The app auto-checks this repo's latest release for updates (see NNT_UPDATE_REPO).
-- [telo-releases](https://github.com/Etienne13435/telo-releases) — Telo release downloads & auto-update feed. Source code lives in a private repository.
+<p align="center">
+<img alt="" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+<img alt="" src="https://img.shields.io/badge/Rust-B7410E?style=flat-square&logo=rust&logoColor=white"/>
+<img alt="" src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
+<img alt="" src="https://img.shields.io/badge/React-087EA4?style=flat-square&logo=react&logoColor=white"/>
+<img alt="" src="https://img.shields.io/badge/Tauri-24C8DB?style=flat-square&logo=tauri&logoColor=white"/>
+<img alt="" src="https://img.shields.io/badge/DuckDB-FFC107?style=flat-square&logo=duckdb&logoColor=white"/>
+<img alt="" src="https://img.shields.io/badge/Linux-333333?style=flat-square&logo=linux&logoColor=white"/>
+</p>
 
-Der Research-Code liegt privat. Öffentlich sind die Auto-Update-Feeds der Desktop-Apps, die daraus entstehen.
-
-## Themen
-
-<details open>
-<summary>Auktionsmarkt-Theorie und Orderflow</summary>
-
-- Market Profile, Value Area, Initial Balance, Volumen am Preis.
-- Orderflow an CME NQ und Krypto-Perps, diskretionär und als Algo.
-
-</details>
-
-<details open>
-<summary>Datenhaltung</summary>
-
-- 475 GB in 65 Ordnern, ein Katalog hält sie fest.
-- Zwölf Prüfungen je Tape: fehlende Bars, Zeitstempel, OHLC, eingefrorene Kurse, Quellen-Abweichung.
-- Archive bis 860 Symbole tief — Funding, Open Interest, Taker-Ratio.
-
-</details>
-
-<details open>
-<summary>Vom Research in den Live-Betrieb</summary>
-
-- Backtest-Engine mit Paritäts-Gate gegen den Live-Bot.
-- Paper-Strecken auf eigenem Server, Urteil nach fester Trade-Zahl.
-- Holdout wird vor dem Lauf festgeschrieben und danach nicht neu verhandelt.
-
-</details>
-
-## Wie diese Seite entsteht
-
-Jede Grafik ist ein selbst gerendertes SVG, zweimal — einmal hell, einmal dunkel — und wird über `prefers-color-scheme` umgeschaltet. Animiert wird mit SMIL und CSS, weil GitHub kein JavaScript in SVG ausführt. Die Zahlen kommen aus [`data/snapshot.json`](./data/snapshot.json); `tools/collect.py` schreibt ihn aus dem privaten Research-Repo, `tools/render.py` zeichnet nur noch daraus. Maschinenlesbar: [AGENTS.md](./AGENTS.md) und [llms.txt](./llms.txt).
-
-<p align="center"><sub>Grafiken aus dem eigenen Datenkatalog gerendert (Stand 2026-10-09): 475 GB, 866.064 Dateien, 84 benotete Tapes.</sub></p>
+<p align="center"><sub>Updated every day by a GitHub Action (last run 2026-12-12). Data catalog as of 2026-12-12. Every chart is a hand-rolled SVG, light and dark, built by tools/render.py.</sub></p>

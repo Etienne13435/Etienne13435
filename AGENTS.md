@@ -1,24 +1,29 @@
 # AGENTS.md
 
-Dieses Repo erzeugt das GitHub-Profil von `Etienne13435`. Es enthält keinen Research-Code.
+This repo builds the GitHub profile of `Etienne13435`. It holds no research code.
 
-## Aufbau
-- `data/snapshot.json` — die einzige Datenquelle fürs Zeichnen. Anonymisiert:
-  Ordner erscheinen als Familie, nie mit Namen; Tapes als Instrument + Zeitrahmen.
-- `tools/collect.py` — schreibt den Snapshot aus dem privaten Research-Repo.
-  Braucht `QUANT_ROOT`. Der einzige Schritt, der Privates liest.
-- `tools/render.py` — zeichnet `assets/*.svg` und schreibt `README.md`.
-  Liest ausschliesslich den Snapshot.
-- `tools/svgkit.py`, `charts.py`, `charts_data.py` — Themes und die Grafiken.
+## Layout
+- `data/snapshot.json`: data catalog numbers. Anonymised: folders appear as a
+  family, never by name; tapes as instrument plus timeframe.
+- `data/public.json`: contribution calendar, repos, app releases, BTC prices.
+- `tools/collect.py`: writes the snapshot from the private research repo.
+  Needs `QUANT_ROOT`. The only step that reads anything private. Runs on the PC.
+- `tools/fetch_public.py`: writes `public.json` from public sources. Runs daily
+  on GitHub (`.github/workflows/refresh.yml`).
+- `tools/render.py`: draws `assets/*.svg` and writes `README.md`. Reads only
+  the two data files. The hand-written texts sit at its top.
+- `tools/svgkit.py`, `charts.py`, `charts_data.py`: themes and the charts.
 
-## Regeln
-- Keine Daten-Vendoren namentlich nennen, in keiner Grafik, keinem Alt-Text, keinem Commit.
-- Jede Grafik doppelt: `-light.svg` und `-dark.svg`, eingebunden per `<picture>`.
-- Kein JavaScript in SVG — GitHub führt es nicht aus. Animation per SMIL und CSS.
-- Kursgrafiken tragen den Hinweis, dass sie Marktdaten zeigen und keine Performance.
+## Rules
+- Never name a data vendor or exchange as a data source, in any chart, alt text or commit.
+- No other businesses or side companies on this profile. It is about trading and research only.
+- Every chart twice: `-light.svg` and `-dark.svg`, embedded with `<picture>`.
+- No JavaScript in SVG, GitHub does not run it. Animate with SMIL and CSS.
+- Price charts carry the note that they show market data, not performance.
 
-## Neu bauen
+## Rebuild
 ```
-QUANT_ROOT=/pfad/zum/research python tools/collect.py
+python tools/fetch_public.py                         # public part
+QUANT_ROOT=/path/to/research python tools/collect.py  # data catalog, PC only
 python tools/render.py
 ```

@@ -28,10 +28,9 @@ def n(v):
     return f"{v:.2f}".rstrip("0").rstrip(".") if isinstance(v, float) else str(v)
 
 
-def de(v, dec=0):
-    """German number formatting: 19.933.395 / 1,8."""
-    s = f"{v:,.{dec}f}"
-    return s.replace(",", "\x00").replace(".", ",").replace("\x00", ".")
+def en(v, dec=0):
+    """English number formatting: 19,933,395 / 1.8."""
+    return f"{v:,.{dec}f}"
 
 
 def head(w, h, title, desc, style=""):

@@ -1,10 +1,10 @@
 {
  "user": "Etienne13435",
- "built": "2026-10-22",
- "catalog_date": "2026-10-09",
- "data_gb": 475.4,
- "data_files": 866064,
- "data_folders": 65,
+ "updated": "2026-12-12",
+ "catalog_date": "2026-12-12",
+ "data_gb": 773.6,
+ "data_files": 962332,
+ "data_folders": 80,
  "instruments": 31,
  "bars_5m": 19933395,
  "history_years": 16,
@@ -12,20 +12,49 @@
  "tapes_grade_a": 63,
  "tapes_grade_b": 17,
  "tapes_grade_c": 4,
- "contributions_365d": 1865,
- "active_days_365d": 152,
- "longest_streak_days": 69,
+ "contributions_365d": 5494,
+ "active_days_365d": 207,
+ "longest_streak_days": 154,
  "families": [
-  "Altdata",
+  "Alt data",
+  "Archives",
   "Backups",
-  "Bibliothek",
-  "Live-Daten",
-  "Sonstiges",
+  "Library",
+  "Live data",
+  "Other",
   "Store",
-  "Tapes",
-  "Vendor-Archive"
+  "Tapes"
+ ],
+ "apps": [
+  {
+   "app": "Telo",
+   "repo": "telo-releases",
+   "tag": "v0.19.13",
+   "date": "2026-12-07",
+   "downloads": 2654
+  },
+  {
+   "app": "NNT",
+   "repo": "nnt-releases",
+   "tag": "v0.5.16",
+   "date": "2026-11-19",
+   "downloads": 2
+  },
+  {
+   "app": "Multicharts",
+   "repo": "multicharts-releases",
+   "tag": "v0.1.5",
+   "date": "2026-07-26",
+   "downloads": 11
+  }
  ],
  "repos": [
+  {
+   "name": "Etienne13435",
+   "desc": "Mein GitHub-Profil: jede Grafik ein selbst gerendertes SVG, hell und dunkel, gezeichnet aus einem Snapshot meines Datenkatalogs.",
+   "stars": 0,
+   "fork": false
+  },
   {
    "name": "multicharts-releases",
    "desc": "Multicharts desktop — public auto-update feed (installers + latest.json). Source is private.",
