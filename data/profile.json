@@ -1,6 +1,6 @@
 {
  "user": "Etienne13435",
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "catalog_date": "2026-12-12",
  "data_gb": 773.6,
  "data_files": 962332,
@@ -12,9 +12,9 @@
  "tapes_grade_a": 63,
  "tapes_grade_b": 17,
  "tapes_grade_c": 4,
- "contributions_365d": 5496,
- "active_days_365d": 207,
- "longest_streak_days": 154,
+ "contributions_365d": 5500,
+ "active_days_365d": 208,
+ "longest_streak_days": 155,
  "families": [
   "Alt data",
   "Archives",
@@ -54,22 +54,10 @@
    "fork": false
   },
   {
-   "name": "multicharts-releases",
-   "desc": "Multicharts desktop — public auto-update feed (installers + latest.json). Source is private.",
-   "stars": 0,
-   "fork": false
-  },
-  {
    "name": "nautilus_trader",
    "desc": "Production-grade Rust-native trading engine with deterministic event-driven architecture",
    "stars": 0,
    "fork": true
-  },
-  {
-   "name": "telo-releases",
-   "desc": "Telo release downloads & auto-update feed. Source code lives in a private repository.",
-   "stars": 0,
-   "fork": false
   }
  ]
 }

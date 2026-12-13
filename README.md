@@ -8,7 +8,7 @@
 <img alt="" src="https://img.shields.io/badge/instruments-31-1f6feb?style=for-the-badge&logo=bitcoin"/>
 </p>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="./assets/stats-light.svg"/><img alt="774 GB, 962,332 files, 31 instruments, 16 years of history, 5,496 contributions in the last 365 days" src="./assets/stats-light.svg" width="100%"/></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="./assets/stats-light.svg"/><img alt="774 GB, 962,332 files, 31 instruments, 16 years of history, 5,500 contributions in the last 365 days" src="./assets/stats-light.svg" width="100%"/></picture></p>
 
 ## Live
 
@@ -75,4 +75,4 @@ Every backtest is only as good as the data under it, so I keep a catalog of all 
 <img alt="" src="https://img.shields.io/badge/Linux-333333?style=flat-square&logo=linux&logoColor=white"/>
 </p>
 
-<p align="center"><sub>Updated every day by a GitHub Action (last run 2026-12-12). Data catalog as of 2026-12-12. Every chart is a hand-rolled SVG, light and dark, built by tools/render.py.</sub></p>
+<p align="center"><sub>Updated every day by a GitHub Action (last run 2026-12-13). Data catalog as of 2026-12-12. Every chart is a hand-rolled SVG, light and dark, built by tools/render.py.</sub></p>
