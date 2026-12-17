@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 260" width="900" height="260" role="img" aria-labelledby="t d" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif">
 <title id="t">BTCUSDT since 2019</title>
-<desc id="d">Logarithmic closing-price line for BTCUSDT from 2019-01-01 to 2026-12-16, 583 daily closes. Market data, not performance.</desc>
+<desc id="d">Logarithmic closing-price line for BTCUSDT from 2019-01-01 to 2026-12-17, 583 daily closes. Market data, not performance.</desc>
 <style>.pc{stroke-dasharray:4200;stroke-dashoffset:4200;animation:draw 2.6s cubic-bezier(.3,.7,.3,1) .2s forwards}@keyframes draw{to{stroke-dashoffset:0}}.ar{animation:af 1.2s ease-out 1.2s both}@keyframes af{from{opacity:0}}</style>
 <rect width="900" height="260" rx="12" fill="#0d1117" stroke="#3d444d"/>
 <text x="24" y="36" fill="#e6edf3" font-size="19" font-weight="700">BTC since 2019</text>
@@ -24,5 +24,5 @@
 <text x="558.76" y="234" fill="#6e7681" font-size="10.5" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace">2024</text>
 <text x="664.63" y="234" fill="#6e7681" font-size="10.5" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace">2025</text>
 <text x="770.49" y="234" fill="#6e7681" font-size="10.5" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace">2026</text>
-<text x="876" y="248" fill="#6e7681" font-size="10.5" text-anchor="end">583 daily closes · 2019-01-01 → 2026-12-16 · log scale · market data, not performance</text>
+<text x="876" y="248" fill="#6e7681" font-size="10.5" text-anchor="end">583 daily closes · 2019-01-01 → 2026-12-17 · log scale · market data, not performance</text>
 </svg>
