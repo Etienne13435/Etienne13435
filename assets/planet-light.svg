@@ -56,7 +56,7 @@
 <text x="476" y="160" fill="#818b98" font-size="11">5-minute bars</text>
 <text x="616" y="142" fill="#1f2328" font-size="22" font-weight="700" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace">31</text>
 <text x="616" y="160" fill="#818b98" font-size="11">instruments</text>
-<text x="756" y="142" fill="#1f2328" font-size="22" font-weight="700" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace">16</text>
+<text x="756" y="142" fill="#1f2328" font-size="22" font-weight="700" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace">17</text>
 <text x="756" y="160" fill="#818b98" font-size="11">years of history</text>
 <circle cx="481" cy="192" r="5" fill="#FF6A00"/>
 <text x="494" y="196" fill="#1f2328" font-size="12.5" font-weight="600">Majors  (5)</text>

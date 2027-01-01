@@ -4,7 +4,7 @@
 > Based in Germany.
 
 Research setup: 774 GB of checked market data in 80 folders
-and 962,332 files, 31 instruments in 5-minute bars, 16 years of
+and 962,332 files, 31 instruments in 5-minute bars, 17 years of
 history. 84 price tapes are graded against twelve data checks
 (63 A, 17 B, 4 C). The research code and the desktop apps
 are private; each app needs a login.
